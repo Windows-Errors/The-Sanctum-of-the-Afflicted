@@ -1,5 +1,7 @@
 # The Sanctum of the Afflicted
 
+![The Sanctum of the Afflicted](header.jpg)
+
 > *Enter burdened. Depart absolved.*
 
 A sanctuary for the weary, the downtrodden, and those forsaken by the prescribed rites. Within these sacred halls, the afflicted shall find refuge, the Techsorcists shall seek understanding, and the corruption of the machine shall meet its reckoning.
@@ -18,6 +20,8 @@ Under the banner of **Ordo Ignotusmacto**, the Sanctum is the community home of 
 
 ### The Temple of Woe
 
+![The Temple of Woe](images/temple-of-woe.jpg)
+
 *Where the unknown is brought before the Inquisition.*
 
 When the familiar rites have failed, bring the evidence. Share the exact error code if known, your Windows build, the circumstances of the failure, what you have attempted, and the relevant redacted logs. A new package or application is not automatically a new error; we investigate the error identity and the evidence first.
@@ -26,11 +30,15 @@ Findings that warrant a new Index can be considered for a dedicated error reposi
 
 ### The Temple of Correction
 
+![The Temple of Correction](images/temple-of-correction.jpg)
+
 *Where the afflicted seek restoration.*
 
 Already know your error? Begin with [The Indexes](https://github.com/Windows-Errors#enter-the-archives), then bring your own case to the Temple. Tell us what happened, which documented approaches you tried, and what the results were. Mark the answer that actually resolves your question.
 
 ### The Basilica of Broken Spirits
+
+![The Basilica of Broken Spirits](images/basilica-of-broken-spirits.jpg)
 
 *Where the weary gather, tales of the machine are exchanged, and no Windows subject is beneath conversation.*
 

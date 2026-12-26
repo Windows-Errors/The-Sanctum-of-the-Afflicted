@@ -2,6 +2,8 @@ body:
   - type: markdown
     attributes:
       value: |
+        ![The Basilica of Broken Spirits](https://raw.githubusercontent.com/Windows-Errors/The-Sanctum-of-the-Afflicted/main/images/basilica-of-broken-spirits.jpg)
+
         ## The Basilica of Broken Spirits
         A place for general Windows conversation. No error code required.
   - type: textarea
