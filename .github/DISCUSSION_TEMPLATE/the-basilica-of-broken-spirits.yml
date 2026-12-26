@@ -1,0 +1,20 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## The Basilica of Broken Spirits
+        A place for general Windows conversation. No error code required.
+  - type: textarea
+    id: discussion
+    attributes:
+      label: "Start the conversation"
+      description: "Share your thoughts, experiences, discoveries, or questions about Windows."
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: "Build or context (optional)"
+      description: "Include a relevant Windows build or feature if it helps the conversation."
+    validations:
+      required: false

@@ -1,0 +1,58 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## The Temple of Correction
+        Where the afflicted seek restoration.
+        
+        Consult the relevant Index if available and explain your own case. A matching error code does not guarantee an identical root cause.
+  - type: input
+    id: error
+    attributes:
+      label: "Error identity"
+      description: "Exact Windows error code, symbolic name, or message."
+    validations:
+      required: true
+  - type: input
+    id: windows-build
+    attributes:
+      label: "Windows version and build"
+      description: "Edition, version, OS build, architecture, and Insider channel (if applicable). Enter what you know."
+      placeholder: "Windows 11 Pro, 26H2, build ..., x64, Dev"
+    validations:
+      required: true
+  - type: input
+    id: index
+    attributes:
+      label: "Relevant Index"
+      description: "Link the error repository or guidance you consulted, if available."
+    validations:
+      required: false
+  - type: textarea
+    id: symptoms
+    attributes:
+      label: "Your case"
+      description: "Describe the failure and when it occurs."
+    validations:
+      required: true
+  - type: textarea
+    id: attempts
+    attributes:
+      label: "Attempted approaches and results"
+      description: "What have you tried, in what order, and what happened? Include relevant commands and exact results."
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Relevant evidence"
+      description: "Paste redacted excerpts or link sanitized evidence. Do not include credentials, private keys, tokens, or signed URLs."
+    validations:
+      required: false
+  - type: textarea
+    id: goal
+    attributes:
+      label: "Desired outcome"
+      description: "What are you trying to restore or verify?"
+    validations:
+      required: false

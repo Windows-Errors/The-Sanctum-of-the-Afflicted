@@ -1,0 +1,51 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## The Temple of Woe
+        Where the unknown is brought before the Inquisition.
+        
+        Describe the failure in plain language. If you do not know the error code yet, that is fine. Redact sensitive information before sharing evidence.
+  - type: input
+    id: error
+    attributes:
+      label: "Error identity"
+      description: "Exact code, symbol, or error message. Enter unknown if unavailable."
+    validations:
+      required: true
+  - type: input
+    id: windows-build
+    attributes:
+      label: "Windows version and build"
+      description: "Edition, version, OS build, architecture, and Insider channel (if applicable). Enter what you know."
+      placeholder: "Windows 11 Pro, 26H2, build ..., x64, Dev"
+    validations:
+      required: true
+  - type: textarea
+    id: failure
+    attributes:
+      label: "The affliction"
+      description: "What operation failed? When did it begin? What behavior did you observe, and what did you expect?"
+    validations:
+      required: true
+  - type: textarea
+    id: attempts
+    attributes:
+      label: "Attempted approaches and results"
+      description: "What have you tried, in what order, and what happened? Include relevant commands and exact results."
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Relevant evidence"
+      description: "Paste redacted excerpts or link sanitized evidence. Do not include credentials, private keys, tokens, or signed URLs."
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: "Additional context"
+      description: "Recent changes, update history, relevant hardware, or other observations."
+    validations:
+      required: false
