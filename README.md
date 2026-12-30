@@ -4,9 +4,9 @@
 
 > *Enter burdened. Depart absolved.*
 
-A sanctuary for the weary, the downtrodden, and those forsaken by the prescribed rites. Within these sacred halls, the afflicted shall find refuge, the Techsorcists shall seek understanding, and the corruption of the machine shall meet its reckoning.
+Afflicted by a Windows error? Here is where you bring your tribulation before Ordo Ignotusmacto. Post your Windows errors and requests for troubleshooting help in the Sanctum's Discussions. Bring forth the error, the symptoms and the evidence; petition the Techsorcists and seek restoration beneath the light of the Emperor.
 
-**[Enter the Sanctum — Discussions](https://github.com/Windows-Errors/The-Sanctum-of-the-Afflicted/discussions)**
+**[Post your Windows error — Enter the Sanctum](https://github.com/Windows-Errors/The-Sanctum-of-the-Afflicted/discussions)**
 
 Under the banner of **Ordo Ignotusmacto**, the Sanctum is the community home of [Windows-Errors](https://github.com/Windows-Errors). We investigate Windows failures, preserve evidence, help one another recover, and make space for conversation about Windows itself.
 
